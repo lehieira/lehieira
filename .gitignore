@@ -1,0 +1,44 @@
+# Internal workflow & memory directories (keep public profile repo clean)
+.specify/
+.antigravity/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Customer & Database exports (secret-leak-prevention)
+*.csv
+*.xlsx
+*.xls
+*.sql
+*.dump
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+*.jsonl
+
+# Logs & Temporary files
+*.log
+logs/
+temp/
+tmp/
+backups/
+
+# User Uploads & Data Directories
+uploads/
+public/uploads/
+storage/
+media/
+user_data/
+exports/
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
