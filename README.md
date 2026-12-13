@@ -64,9 +64,9 @@
   <p>
     <a href="https://skillicons.dev">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,kotlin,js,c,cpp,cs,rust,lua,bash,powershell&amp;theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,kotlin,js,c,cpp,cs,rust,lua,bash,powershell&amp;theme=light" />
-        <img src="https://skillicons.dev/icons?i=py,java,kotlin,js,c,cpp,cs,rust,lua,bash,powershell&amp;theme=dark" alt="Languages and Scripting: Python, Java, Kotlin, JavaScript, C, C++, C#, Rust, Lua, Bash, PowerShell" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Ckotlin%2Cjs%2Cc%2Ccpp%2Ccs%2Crust%2Clua%2Cbash%2Cpowershell&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Ckotlin%2Cjs%2Cc%2Ccpp%2Ccs%2Crust%2Clua%2Cbash%2Cpowershell&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=py%2Cjava%2Ckotlin%2Cjs%2Cc%2Ccpp%2Ccs%2Crust%2Clua%2Cbash%2Cpowershell&amp;theme=dark" alt="Languages and Scripting: Python, Java, Kotlin, JavaScript, C, C++, C#, Rust, Lua, Bash, PowerShell" />
       </picture>
     </a>
   </p>
@@ -75,9 +75,9 @@
   <p>
     <a href="https://skillicons.dev">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,npm,electron,dotnet,figma&amp;theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,npm,electron,dotnet,figma&amp;theme=light" />
-        <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,npm,electron,dotnet,figma&amp;theme=dark" alt="Web, Desktop and Design: HTML, CSS, Tailwind CSS, React, Node.js, npm, Electron, .NET, Figma" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Ctailwind%2Creact%2Cnodejs%2Cnpm%2Celectron%2Cdotnet%2Cfigma&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Ctailwind%2Creact%2Cnodejs%2Cnpm%2Celectron%2Cdotnet%2Cfigma&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=html%2Ccss%2Ctailwind%2Creact%2Cnodejs%2Cnpm%2Celectron%2Cdotnet%2Cfigma&amp;theme=dark" alt="Web, Desktop and Design: HTML, CSS, Tailwind CSS, React, Node.js, npm, Electron, .NET, Figma" />
       </picture>
     </a>
   </p>
@@ -86,9 +86,9 @@
   <p>
     <a href="https://skillicons.dev">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,arch,debian,redhat,nix,windows,apple,docker,nginx,cloudflare&amp;theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,arch,debian,redhat,nix,windows,apple,docker,nginx,cloudflare&amp;theme=light" />
-        <img src="https://skillicons.dev/icons?i=linux,arch,debian,redhat,nix,windows,apple,docker,nginx,cloudflare&amp;theme=dark" alt="OS, Distros and Infrastructure: Linux, Arch, Debian, Red Hat, Nix, Windows, Apple, Docker, Nginx, Cloudflare" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Carch%2Cdebian%2Credhat%2Cnix%2Cwindows%2Capple%2Cdocker%2Cnginx%2Ccloudflare&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux%2Carch%2Cdebian%2Credhat%2Cnix%2Cwindows%2Capple%2Cdocker%2Cnginx%2Ccloudflare&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=linux%2Carch%2Cdebian%2Credhat%2Cnix%2Cwindows%2Capple%2Cdocker%2Cnginx%2Ccloudflare&amp;theme=dark" alt="OS, Distros and Infrastructure: Linux, Arch, Debian, Red Hat, Nix, Windows, Apple, Docker, Nginx, Cloudflare" />
       </picture>
     </a>
   </p>
@@ -97,9 +97,9 @@
   <p>
     <a href="https://skillicons.dev">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,vscode,idea,androidstudio,gtk,unreal,robloxstudio,blender,discord&amp;theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,vscode,idea,androidstudio,gtk,unreal,robloxstudio,blender,discord&amp;theme=light" />
-        <img src="https://skillicons.dev/icons?i=mysql,vscode,idea,androidstudio,gtk,unreal,robloxstudio,blender,discord&amp;theme=dark" alt="Data, IDEs, Game and 3D Tools: MySQL, VS Code, IntelliJ IDEA, Android Studio, GTK, Unreal Engine, Roblox Studio, Blender, Discord" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cvscode%2Cidea%2Candroidstudio%2Cgtk%2Cunreal%2Crobloxstudio%2Cblender%2Cdiscord&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Cvscode%2Cidea%2Candroidstudio%2Cgtk%2Cunreal%2Crobloxstudio%2Cblender%2Cdiscord&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=mysql%2Cvscode%2Cidea%2Candroidstudio%2Cgtk%2Cunreal%2Crobloxstudio%2Cblender%2Cdiscord&amp;theme=dark" alt="Data, IDEs, Game and 3D Tools: MySQL, VS Code, IntelliJ IDEA, Android Studio, GTK, Unreal Engine, Roblox Studio, Blender, Discord" />
       </picture>
     </a>
   </p>
@@ -164,8 +164,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090712,50:4C1D95,100:7C3AED&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=F5F3FF&amp;fontAlignY=72" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312E81,50:5B21B6,100:8B5CF6&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=FFFFFF&amp;fontAlignY=72" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090712,50:4C1D95,100:7C3AED&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=F5F3FF&amp;fontAlignY=72" alt="Waving midnight purple footer banner: Keep Shipping, Keep Optimizing" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090712%2C50:4C1D95%2C100:7C3AED&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=F5F3FF&amp;fontAlignY=72" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312E81%2C50:5B21B6%2C100:8B5CF6&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=FFFFFF&amp;fontAlignY=72" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090712%2C50:4C1D95%2C100:7C3AED&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=F5F3FF&amp;fontAlignY=72" alt="Waving midnight purple footer banner: Keep Shipping, Keep Optimizing" width="100%" />
   </picture>
 </div>
