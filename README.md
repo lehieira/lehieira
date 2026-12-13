@@ -1,31 +1,27 @@
 <div align="center">
   <a href="https://lehieira.click/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img src="./assets/hero-dark.svg" alt="Hieira — FPT IT Student, Systems and Fullstack Developer" width="100%" />
-    </picture>
+    <img src="./assets/hero-banner.png" alt="Hieira — GitHub Profile Banner" width="100%" />
   </a>
 
-  <br /><br />
+  <h1>Hi 👋, I'm Hieira</h1>
 
   <a href="https://github.com/lehieira">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=FPT+IT+Student+%7C+Crafting+Fast+%26+Clean+Software;Desktop+Utilities%2C+Web+Apps+%26+Automation+Scripts;Linux%2C+Windows+LTSC+Optimization+%26+Self-Hosting" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=0284C7&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=FPT+IT+Student+%7C+Crafting+Fast+%26+Clean+Software;Desktop+Utilities%2C+Web+Apps+%26+Automation+Scripts;Linux%2C+Windows+LTSC+Optimization+%26+Self-Hosting" />
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=FPT+IT+Student+%7C+Crafting+Fast+%26+Clean+Software;Desktop+Utilities%2C+Web+Apps+%26+Automation+Scripts;Linux%2C+Windows+LTSC+Optimization+%26+Self-Hosting" alt="Typing animation: FPT IT Student, Desktop Utilities, Web Apps, Linux and Self-Hosting" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=FPT+IT+Student+%7C+Crafting+Fast+%26+Clean+Software;Desktop+Utilities%2C+Web+Apps+%26+Automation+Scripts;Linux%2C+Windows+LTSC+Optimization+%26+Self-Hosting" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=6D28D9&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=FPT+IT+Student+%7C+Crafting+Fast+%26+Clean+Software;Desktop+Utilities%2C+Web+Apps+%26+Automation+Scripts;Linux%2C+Windows+LTSC+Optimization+%26+Self-Hosting" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=FPT+IT+Student+%7C+Crafting+Fast+%26+Clean+Software;Desktop+Utilities%2C+Web+Apps+%26+Automation+Scripts;Linux%2C+Windows+LTSC+Optimization+%26+Self-Hosting" alt="Typing animation: FPT IT Student, Desktop Utilities, Web Apps, Linux and Self-Hosting" />
     </picture>
   </a>
 
   <p>
     <a href="https://lehieira.click/">
-      <img src="https://img.shields.io/badge/Website-lehieira.click-0284C7?style=for-the-badge&amp;labelColor=0F172A&amp;logo=googlechrome&amp;logoColor=38BDF8" alt="Website lehieira.click" />
+      <img src="https://img.shields.io/badge/Website-lehieira.click-7C3AED?style=for-the-badge&amp;labelColor=0D0B18&amp;logo=googlechrome&amp;logoColor=DDD6FE" alt="Website lehieira.click" />
     </a>
     <a href="https://github.com/lehieira">
-      <img src="https://img.shields.io/badge/GitHub-@lehieira-334155?style=for-the-badge&amp;labelColor=0F172A&amp;logo=github&amp;logoColor=white" alt="GitHub profile @lehieira" />
+      <img src="https://img.shields.io/badge/GitHub-@lehieira-312E81?style=for-the-badge&amp;labelColor=0D0B18&amp;logo=github&amp;logoColor=white" alt="GitHub profile @lehieira" />
     </a>
-    <img src="https://img.shields.io/badge/Team-Quality-4F46E5?style=for-the-badge&amp;labelColor=0F172A" alt="Team Quality" />
-    <img src="https://img.shields.io/badge/Focus-Linux_%26_Self--Hosting-0EA5E9?style=for-the-badge&amp;labelColor=0F172A&amp;logo=linux&amp;logoColor=white" alt="Focus Linux and Self-Hosting" />
+    <img src="https://img.shields.io/badge/Team-Quality-6D28D9?style=for-the-badge&amp;labelColor=0D0B18" alt="Team Quality" />
+    <img src="https://img.shields.io/badge/Focus-Linux_%26_Self--Hosting-4F46E5?style=for-the-badge&amp;labelColor=0D0B18&amp;logo=linux&amp;logoColor=white" alt="Focus Linux and Self-Hosting" />
   </p>
 </div>
 
@@ -33,22 +29,17 @@
 
 <!--
   🖼️ HƯỚNG DẪN THAY ẢNH CÁ NHÂN / THÊM ẢNH SỞ THÍCH:
-  1. Để đổi ảnh bên phải mục About Me: chỉ cần thay file `assets/profile-art.png` bằng ảnh của bạn (giữ nguyên tên file).
-  2. Để thêm hàng ảnh sở thích nhỏ bên dưới About Me (giống mẫu CAPYBACHE), bỏ ảnh vào `assets/` rồi chèn:
-     <p align="left">
-       <img src="./assets/anh-1.png" height="120" alt="Mo ta anh 1" />
-       &nbsp;&nbsp;
-       <img src="./assets/anh-2.png" height="120" alt="Mo ta anh 2" />
-     </p>
+  1. Đổi ảnh Hero phía trên: thay file `assets/hero-banner.png`.
+  2. Đổi ảnh bên phải mục About Me: thay file `assets/profile-art.png`.
 -->
-<img align="right" src="./assets/profile-art.png" width="280" alt="Hieira nocturnal developer desk illustration" />
+<img align="right" src="./assets/profile-art.png" width="260" alt="Hieira profile character illustration" />
 
 ### 👨‍💻 About Me
 
 - 🎓 **IT Student** at **FPT University** &amp; member of **Team Quality**.
 - 🛠️ Crafting **desktop utilities**, **modern web apps**, and **automation scripts** focused on speed &amp; clean UX.
-- 🐧 Deep into **Linux**, **Windows OS optimization** (LTSC, debloating, low-latency tuning), and **self-hosting**.
-- 🌱 Currently leveling up across **Rust**, **TypeScript / Next.js**, **Java / C++**, **PostgreSQL**, and **Docker**.
+- 🐧 Deep into **Linux** (*Arch, Debian, Red Hat, Nix*), **Windows LTSC optimization**, and **self-hosting**.
+- 🌱 Building across **Python, Rust, C/C++/C#, Java/Kotlin, JS/Node.js, Electron, React** &amp; **Game/3D tooling**.
 - 🌐 Portfolio &amp; personal hub at **[lehieira.click](https://lehieira.click/)**.
 - 💬 Ask me about **OS optimization, desktop tooling, Linux, or Web Dev**.
 
@@ -69,35 +60,46 @@
 <div align="center">
   <h3>🛠️ Languages &amp; Tools</h3>
 
-  <p><sub><b>SYSTEMS, SCRIPTING &amp; OS</b></sub></p>
+  <p><sub><b>LANGUAGES &amp; SCRIPTING</b></sub></p>
   <p>
     <a href="https://skillicons.dev">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,cs,py,powershell,linux,bash&amp;theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,cs,py,powershell,linux,bash&amp;theme=light" />
-        <img src="https://skillicons.dev/icons?i=rust,cs,py,powershell,linux,bash&amp;theme=dark" alt="Systems and Scripting skills: Rust, C#, Python, PowerShell, Linux, Bash" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,kotlin,js,c,cpp,cs,rust,lua,bash,powershell&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,kotlin,js,c,cpp,cs,rust,lua,bash,powershell&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=py,java,kotlin,js,c,cpp,cs,rust,lua,bash,powershell&amp;theme=dark" alt="Languages and Scripting: Python, Java, Kotlin, JavaScript, C, C++, C#, Rust, Lua, Bash, PowerShell" />
       </picture>
     </a>
   </p>
 
-  <p><sub><b>WEB &amp; FRONTEND</b></sub></p>
+  <p><sub><b>WEB, DESKTOP &amp; DESIGN</b></sub></p>
   <p>
     <a href="https://skillicons.dev">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&amp;theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&amp;theme=light" />
-        <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&amp;theme=dark" alt="Web and Frontend skills: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,npm,electron,dotnet,figma&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,npm,electron,dotnet,figma&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,npm,electron,dotnet,figma&amp;theme=dark" alt="Web, Desktop and Design: HTML, CSS, Tailwind CSS, React, Node.js, npm, Electron, .NET, Figma" />
       </picture>
     </a>
   </p>
 
-  <p><sub><b>CORE CS, DATABASE &amp; DEV TOOLS</b></sub></p>
+  <p><sub><b>OS, DISTROS &amp; INFRASTRUCTURE</b></sub></p>
   <p>
     <a href="https://skillicons.dev">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,java,postgres,docker,git,vscode&amp;theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,java,postgres,docker,git,vscode&amp;theme=light" />
-        <img src="https://skillicons.dev/icons?i=c,cpp,java,postgres,docker,git,vscode&amp;theme=dark" alt="Core CS, Database and Dev Tools: C, C++, Java, PostgreSQL, Docker, Git, VS Code" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,arch,debian,redhat,nix,windows,apple,docker,nginx,cloudflare&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,arch,debian,redhat,nix,windows,apple,docker,nginx,cloudflare&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=linux,arch,debian,redhat,nix,windows,apple,docker,nginx,cloudflare&amp;theme=dark" alt="OS, Distros and Infrastructure: Linux, Arch, Debian, Red Hat, Nix, Windows, Apple, Docker, Nginx, Cloudflare" />
+      </picture>
+    </a>
+  </p>
+
+  <p><sub><b>DATA, IDEs, GAME &amp; 3D TOOLS</b></sub></p>
+  <p>
+    <a href="https://skillicons.dev">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,vscode,idea,androidstudio,gtk,unreal,robloxstudio,blender,discord&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,vscode,idea,androidstudio,gtk,unreal,robloxstudio,blender,discord&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=mysql,vscode,idea,androidstudio,gtk,unreal,robloxstudio,blender,discord&amp;theme=dark" alt="Data, IDEs, Game and 3D Tools: MySQL, VS Code, IntelliJ IDEA, Android Studio, GTK, Unreal Engine, Roblox Studio, Blender, Discord" />
       </picture>
     </a>
   </p>
@@ -162,8 +164,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:1D4ED8,100:06B6D4&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=F8FAFC&amp;fontAlignY=72" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1D4ED8,50:0284C7,100:38BDF8&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=FFFFFF&amp;fontAlignY=72" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:1D4ED8,100:06B6D4&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=F8FAFC&amp;fontAlignY=72" alt="Waving gradient footer banner: Keep Shipping, Keep Optimizing" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090712,50:4C1D95,100:7C3AED&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=F5F3FF&amp;fontAlignY=72" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312E81,50:5B21B6,100:8B5CF6&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=FFFFFF&amp;fontAlignY=72" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090712,50:4C1D95,100:7C3AED&amp;height=120&amp;section=footer&amp;text=Keep%20Shipping%20%C2%B7%20Keep%20Optimizing&amp;fontSize=18&amp;fontColor=F5F3FF&amp;fontAlignY=72" alt="Waving midnight purple footer banner: Keep Shipping, Keep Optimizing" width="100%" />
   </picture>
 </div>
