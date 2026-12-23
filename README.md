@@ -129,9 +129,9 @@
       Công cụ tối ưu Max FPS &amp; giảm độ trễ hệ thống chuyên biệt cho Valorant.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lehieira/SnowKernel"><b>❄️ SnowKernel</b></a><br />
-      <sub><code>Shell</code> · Android Kernel</sub><br /><br />
-      Custom kernel tối ưu hiệu năng và độ mượt cho Realme GT6 (<code>RMX3800</code>).
+      <a href="https://github.com/lehieira/SnowKernel-Oplus"><b>❄️ SnowKernel-Oplus</b></a><br />
+      <sub><code>Shell</code> · Android GKI Kernel</sub><br /><br />
+      Custom GKI kernel tối ưu hiệu năng, bảo mật &amp; ẩn root cho flagship <b>Oplus ColorOS 17</b> (<code>SM8650</code> · <code>SM8750</code> · <code>SM8850</code>).
     </td>
   </tr>
   <tr>
